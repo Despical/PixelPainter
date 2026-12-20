@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Java-25-007396.svg" alt="Java 25">
   <img src="https://img.shields.io/badge/Gradle-9.8.2-079ec0?logo=gradle&amp;logoColor=white" alt="Gradle 9.8.2">
-  <img src="https://img.shields.io/badge/Paper_%26_forks-1.21.11%E2%80%9326.3-62b47a" alt="Paper and forks 1.21.11 to 26.3">
+  <img src="https://img.shields.io/badge/Paper_%26_forks-1.21.11%E2%80%9326.4-62b47a" alt="Paper and forks 1.21.11 to 26.4">
   <img src="https://img.shields.io/badge/Folia-supported-4f8fba" alt="Folia supported">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3 license"></a>
 </p>
@@ -31,7 +31,7 @@
 ## Requirements
 
 - **Java 25 or newer**, including when the server runs Minecraft 1.21.11.
-- **Paper or a Paper-based fork, or Folia, versions 1.21.11 through 26.3 inclusive.**
+- **Paper or a Paper-based fork, or Folia, versions 1.21.11 through 26.4 inclusive.**
 - Minecraft Java Edition clients that can join the server's protocol version.
 
 ## Compatibility
@@ -40,9 +40,9 @@ PixelPainter 2.0 compiles against the Paper 1.21.11 API and declares that minimu
 
 | Server software and version | Status |
 | --- | --- |
-| Paper 1.21.11 through 26.3 | Supported. Started and smoke-tested on Paper 1.21.11 and 26.3. |
-| Paper-based forks (for example Purpur) | Supported on 1.21.11 through 26.3 while they keep Paper's plugin API. |
-| Folia 1.21.11 through 26.3 | Supported (`folia-supported: true`). Started on Folia 26.3 and exercised in game: painting, cancel and undo. |
+| Paper 1.21.11 through 26.4 | Supported. Started and smoke-tested on Paper 1.21.11 and 26.3. |
+| Paper-based forks (for example Purpur) | Supported on 1.21.11 through 26.4 while they keep Paper's plugin API. |
+| Folia 1.21.11 through 26.4 | Supported (`folia-supported: true`). Started on Folia 26.3 and exercised in game: painting, cancel and undo. |
 | Paper 1.21.10 and earlier | Not supported. Use PixelPainter 1.x. |
 | Spigot and CraftBukkit | Not supported. |
 | Minecraft 1.8 through 1.12 | Not supported; these versions lack the block data the plugin relies on. |

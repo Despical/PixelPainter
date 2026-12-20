@@ -4,7 +4,7 @@ plugins {
 }
 
 group = 'dev.despical'
-version = '2.0.3'
+version = '2.0.4'
 
 java {
     toolchain {
@@ -19,11 +19,11 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    compileOnly 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
     implementation 'co.aikar:acf-bukkit:0.5.1-SNAPSHOT'
     implementation 'com.twelvemonkeys.imageio:imageio-webp:3.15.3'
     implementation 'org.bstats:bstats-bukkit:3.2.1'
-    testImplementation 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    testImplementation 'io.papermc.paper:paper-api:26.4.1.build.78-alpha'
     testImplementation platform('org.junit:junit-bom:5.14.5')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
